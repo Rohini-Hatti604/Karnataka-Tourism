@@ -1,0 +1,132 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Food Trails | Karnataka Tourism">
+  <main class="bg-slate-950 text-slate-50">
+    <section class="mx-auto max-w-6xl px-6 pt-16 pb-10 md:pt-20 md:pb-14">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">Experiences</p>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-50 md:text-4xl">
+        Food Trails across Karnataka
+      </h1>
+      <p class="mt-3 max-w-3xl text-sm text-slate-300 md:text-base">
+        From temple-town prasada and Udupi tiffin to coastal seafood, filter coffee, and Bengaluru's cafes, follow
+        these suggested food trails to taste Karnataka, one plate at a time.
+      </p>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-6 pb-16 md:pb-20">
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Trail: Bengaluru Cafes & Nightlife -->
+        <a
+          href="/destinations/bengaluru/food-nightlife"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/bengaluru/food-nightlife.jpg"
+              alt="Food and nightlife scenes in Bengaluru"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">City Food Trail</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Cafes, Darshinis & Breweries</h2>
+            <p class="text-sm text-slate-300">
+              Plan a day of filter coffee, darshini breakfasts, street food, and craft breweries across Bengaluru.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Bengaluru • Cafes • Nightlife</p>
+          </div>
+        </a>
+
+        <!-- Trail: Udupi Temple & Coastal Flavours -->
+        <a
+          href="/destinations/udupi"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/food-trails/udupi-tiffin.jpg"
+              alt="Traditional Udupi tiffin with idlis and dosa"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">Temple Food Trail</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Udupi Temple & Coastal Cuisine</h2>
+            <p class="text-sm text-slate-300">
+              Combine temple prasada, classic Udupi tiffin, and simple coastal meals near Malpe and Car Street.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Udupi • Temple Food • Coastal Plates</p>
+          </div>
+        </a>
+
+        <!-- Trail: Coastal Seafood & Beach Shacks -->
+        <a
+          href="/beaches-coast"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/food-trails/sea-food.jpg"
+              alt="Coastal seafood thali and beach snacks"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">Seafood Trail</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Gokarna & Karwar Seafood Stops</h2>
+            <p class="text-sm text-slate-300">
+              Follow a coastal route of fish thalis, beach shacks, and sunset snacks along Gokarna and Karwar.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Gokarna • Karwar • Arabian Sea</p>
+          </div>
+        </a>
+
+        <!-- Trail: Mysuru Sweets & Old Markets -->
+        <a
+          href="/destinations/mysuru"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/food-trails/mysore-pak.jpg"
+              alt="Mysore Pak and traditional sweets from Mysuru"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">Heritage Food Trail</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Mysuru Sweets & Market Bites</h2>
+            <p class="text-sm text-slate-300">
+              Map an evening around Mysore Pak, idlis, dosa joints, and bustling markets near the palace.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Mysuru • Sweets • Tiffin</p>
+          </div>
+        </a>
+
+        <!-- Trail: Coffee Country Kitchens -->
+        <a
+          href="/destinations/coorg"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/food-trails/coffee-kirtchen images.jpg"
+              alt="Coffee kitchen and homestay dining area"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">Homestay Food Trail</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Coffee Country Kitchens</h2>
+            <p class="text-sm text-slate-300">
+              Think estate stays, Kodava dishes, and long conversations over cups of freshly brewed coffee.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Coorg • Chikmagalur • Coffee</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+</Layout>

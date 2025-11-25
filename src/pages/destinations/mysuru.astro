@@ -1,0 +1,110 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import MysuruGallery from '../../components/MysuruGallery.tsx';
+---
+
+<Layout title="Mysuru | Karnataka Tourism">
+  <main class="bg-slate-950 text-slate-50">
+    <section class="relative mx-auto max-w-6xl px-6 pt-16 pb-10 md:pt-20 md:pb-14">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">
+        Royal City of Karnataka
+      </p>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-50 md:text-4xl">
+        Mysuru
+      </h1>
+      <p class="mt-3 max-w-3xl text-sm text-slate-300 md:text-base">
+        Once the capital of the Wodeyar dynasty, Mysuru (Mysore) is famous for its grand palace, tree-lined
+        boulevards, Dasara celebrations, and views from the sacred Chamundi Hills. It blends royal heritage with
+        a relaxed, leafy charm.
+      </p>
+    </section>
+
+    <section class="mx-auto max-w-6xl grid gap-6 px-6 pb-16 md:grid-cols-[2fr,1fr] md:pb-20">
+      <!-- Main highlights: clicking a card can navigate to a dedicated detail page -->
+      <div class="space-y-5">
+        <a
+          href="/destinations/mysuru/chamundi-betta"
+          class="block rounded-2xl border border-slate-800 bg-slate-900/70 p-5 hover:border-emerald-500/80 hover:bg-slate-900/90 transition"
+        >
+          <div class="mb-3 overflow-hidden rounded-xl border border-slate-800">
+            <img
+              src="/images/mysuru/chamundi-hills.jpg"
+              alt="Chamundi Hills view over Mysuru"
+              class="w-full h-72 object-cover md:h-80"
+            />
+          </div>
+          <h2 class="text-lg font-semibold text-slate-50">Chamundi Betta (Chamundi Hills)</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            Rising about 1,000 meters above sea level, Chamundi Hills offer panoramic views over Mysuru. The
+            Chamundeshwari Temple at the summit is one of the Shakti Peethas and a key pilgrimage site. On the
+            way up, the giant Nandi statue carved from a single rock is another highlight.
+          </p>
+        </a>
+
+        <a
+          href="/destinations/mysuru/mysore-palace"
+          class="block rounded-2xl border border-slate-800 bg-slate-900/70 p-5 hover:border-emerald-500/80 hover:bg-slate-900/90 transition"
+        >
+          <div class="mb-3 overflow-hidden rounded-xl border border-slate-800">
+            <img
+              src="/images/mysuru/mysore-palace.jpg"
+              alt="Illuminated Mysore Palace at night"
+              class="w-full h-72 object-cover md:h-80"
+            />
+          </div>
+          <h2 class="text-lg font-semibold text-slate-50">Mysore Palace</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            The Amba Vilas Palace, commonly called Mysore Palace, is the iconic face of the city. Its Indo-Saracenic
+            architecture, intricately carved doors, stained-glass ceilings, and illuminated night view during Dasara
+            make it one of India's most visited monuments.
+          </p>
+        </a>
+
+        <a
+          href="/destinations/mysuru/brindavan-gardens"
+          class="block rounded-2xl border border-slate-800 bg-slate-900/70 p-5 hover:border-emerald-500/80 hover:bg-slate-900/90 transition"
+        >
+          <div class="mb-3 overflow-hidden rounded-xl border border-slate-800">
+            <img
+              src="/images/mysuru/brindavan-gardens.jpg"
+              alt="Brindavan Gardens musical fountain"
+              class="w-full h-72 object-cover md:h-80"
+            />
+          </div>
+          <h2 class="text-lg font-semibold text-slate-50">Brindavan Gardens & KRS Dam</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            Located about 20 km from Mysuru, Brindavan Gardens are known for their symmetrical design, musical
+            fountain show, and the backdrop of the Krishnaraja Sagar (KRS) Dam. Evenings here are especially
+            vibrant with lights and water displays.
+          </p>
+        </a>
+
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/70 p-5">
+          <h2 class="text-lg font-semibold text-slate-50">Cultural & Heritage Trail</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            Extend your Mysuru visit with stops at the Jaganmohan Palace Art Gallery, St. Philomena's Church, the
+            Mysuru Zoo, and the bustling Devaraja Market for flowers, spices, and traditional sweets like Mysore Pak.
+          </p>
+        </article>
+      </div>
+
+      <!-- Quick info card -->
+      <aside class="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-5 text-sm text-slate-200">
+        <div>
+          <h2 class="text-sm font-semibold text-slate-50">Trip Essentials</h2>
+          <ul class="mt-2 space-y-1 text-xs text-slate-300">
+            <li><span class="font-semibold text-emerald-300">Nearest Airport:</span> Mysuru Airport (domestic), Bengaluru International (about 170 km)</li>
+            <li><span class="font-semibold text-emerald-300">Nearest Railway Station:</span> Mysuru Junction</li>
+            <li><span class="font-semibold text-emerald-300">Best Time:</span> Oct - Feb for pleasant weather and Dasara festivities</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-sm font-semibold text-slate-50">Ideal Duration</h2>
+          <p class="mt-1 text-xs text-slate-300">2 - 3 days to cover major attractions in and around the city.</p>
+        </div>
+      </aside>
+    </section>
+
+    <MysuruGallery client:load />
+  </main>
+</Layout>

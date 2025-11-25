@@ -1,11 +1,344 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import HeroKarnataka from '../components/HeroKarnataka.tsx';
 ---
 
 <Layout>
-	<Welcome />
+  <div
+    id="page-loader"
+    class="fixed inset-0 z-50 flex items-center justify-center bg-slate-950 text-slate-50 transition-opacity duration-500"
+  >
+    <div class="flex flex-col items-center gap-3">
+      <div class="h-10 w-10 animate-spin rounded-full border-2 border-emerald-400 border-t-transparent" />
+      <p class="text-xs font-semibold tracking-[0.2em] text-emerald-300 uppercase">Loading Karnataka Tourism</p>
+    </div>
+  </div>
+
+  <main class="bg-slate-950 text-slate-50">
+    <!-- Hero section (React) -->
+    <HeroKarnataka client:load />
+
+    <!-- Destinations section -->
+    <section
+      id="destinations"
+      class="mx-auto max-w-6xl space-y-8 px-6 py-16 md:py-20"
+    >
+      <div class="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">
+            Signature Places
+          </p>
+          <h2 class="mt-1 text-2xl font-semibold tracking-tight text-slate-50 md:text-3xl">
+            Discover Karnataka's iconic destinations
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-slate-300">
+          From palace-lit streets of Mysuru to the golden ruins of Hampi and the calm shores of Gokarna, each
+          destination offers a unique world of its own.
+        </p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <a href="/destinations/mysuru" class="group block">
+          <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60">
+            <div class="h-40 md:h-44 overflow-hidden">
+              <img
+                src="/images/fairs-festivals/mysuru-dasara.jpg"
+                alt="Mysuru Dasara procession and illuminated Mysore Palace"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="space-y-2 p-5">
+              <h3 class="text-lg font-semibold text-slate-50">Mysuru</h3>
+              <p class="text-sm text-slate-300">
+                The City of Palaces, famous for Mysuru Palace, Dasara celebrations, and timeless royal charm.
+              </p>
+              <p class="text-xs font-medium text-emerald-300">Heritage • Culture • Festivals</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="/destinations/hampi" class="group block">
+          <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60">
+            <div class="h-40 md:h-44 overflow-hidden">
+              <img
+                src="/images/Hampi/Vijaya_Vittala_Temple.jpg"
+                alt="Vijaya Vittala Temple complex at Hampi"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="space-y-2 p-5">
+              <h3 class="text-lg font-semibold text-slate-50">Hampi</h3>
+              <p class="text-sm text-slate-300">
+                Walk amidst the boulders, temples, and markets of the legendary Vijayanagara Empire, a UNESCO site.
+              </p>
+              <p class="text-xs font-medium text-emerald-300">UNESCO • Ancient Ruins</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="/destinations/coorg" class="group block">
+          <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60">
+            <div class="h-40 md:h-44 overflow-hidden">
+              <img
+                src="/images/hill-stations/chikmagalur-kemmanagundi.jpg"
+                alt="Hills and coffee estates around Coorg and Chikmagalur"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="space-y-2 p-5">
+              <h3 class="text-lg font-semibold text-slate-50">Coorg & Chikmagalur</h3>
+              <p class="text-sm text-slate-300">
+                Misty hills, coffee plantations, and waterfalls create Karnataka's most loved hill escapes.
+              </p>
+              <p class="text-xs font-medium text-emerald-300">Hill Stations • Coffee Trails</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="/destinations/gokarna" class="group block">
+          <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60">
+            <div class="h-40 md:h-44 overflow-hidden">
+              <img
+                src="/images/beaches-cost/karwar-coastal-drives.jpg"
+                alt="Karwar and Gokarna coastal views"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="space-y-2 p-5">
+              <h3 class="text-lg font-semibold text-slate-50">Gokarna & Karwar</h3>
+              <p class="text-sm text-slate-300">
+                Peaceful beaches, temple towns, and dramatic sunsets along the Arabian Sea coast.
+              </p>
+              <p class="text-xs font-medium text-emerald-300">Beaches • Coastal Karnataka</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="/destinations/bengaluru" class="group block">
+          <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60">
+            <div class="h-40 md:h-44 overflow-hidden">
+              <img
+                src="/images/bengaluru/Vidhana-Soudha.jpg"
+                alt="Vidhana Soudha building in Bengaluru"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="space-y-2 p-5">
+              <h3 class="text-lg font-semibold text-slate-50">Bengaluru</h3>
+              <p class="text-sm text-slate-300">
+                India’s tech capital with vibrant nightlife, gardens, cafes, and a cosmopolitan culture.
+              </p>
+              <p class="text-xs font-medium text-emerald-300">City Life • Food • Nightlife</p>
+            </div>
+          </article>
+        </a>
+
+        <a href="/destinations/jog-falls" class="group block">
+          <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60">
+            <div class="h-40 md:h-44 overflow-hidden">
+              <img
+                src="/images/jog-falls/viewpoints-trails.jpg"
+                alt="Jog Falls and Western Ghats landscape"
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="space-y-2 p-5">
+              <h3 class="text-lg font-semibold text-slate-50">Jog Falls & Western Ghats</h3>
+              <p class="text-sm text-slate-300">
+                Witness one of India’s tallest waterfalls and drive through lush, cloud-kissed ghats.
+              </p>
+              <p class="text-xs font-medium text-emerald-300">Waterfalls • Scenic Drives</p>
+            </div>
+          </article>
+        </a>
+      </div>
+    </section>
+
+    <!-- Experiences section -->
+    <section id="experiences" class="border-y border-slate-800 bg-slate-950/60">
+      <div class="mx-auto flex max-w-6xl flex-col gap-10 px-6 py-16 md:flex-row md:items-center md:py-20">
+        <div class="flex-1 space-y-4">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">
+            Culture • Food • Nature
+          </p>
+          <h2 class="text-2xl font-semibold tracking-tight text-slate-50 md:text-3xl">
+            Feel the soul of Karnataka through its experiences
+          </h2>
+          <p class="text-sm text-slate-300">
+            Witness grand processions of Mysuru Dasara, the rhythm of Yakshagana, the thrill of Kambala, and the
+            fragrance of freshly roasted coffee in hill towns. Karnataka invites you to live a story in every corner.
+          </p>
+        </div>
+
+        <div class="flex-1 grid gap-4 sm:grid-cols-2">
+          <a href="/fairs-festivals" class="block rounded-2xl border border-emerald-400/40 bg-slate-900/70 p-4 text-sm shadow-lg shadow-emerald-500/30 hover:border-emerald-400 hover:shadow-emerald-400/40 transition">
+            <h3 class="text-sm font-semibold text-slate-50">Festivals & Traditions</h3>
+            <p class="mt-1 text-xs text-slate-300">
+              Mysuru Dasara, Karaga, Kambala, and Yakshagana theatre bring alive centuries of stories.
+            </p>
+          </a>
+          <a href="/experiences/food-trails" class="block rounded-2xl border border-slate-700 bg-slate-900/70 p-4 text-sm hover:border-emerald-400/60 transition">
+            <h3 class="text-sm font-semibold text-slate-50">Flavours of Karnataka</h3>
+            <p class="mt-1 text-xs text-slate-300">
+              Relish Bisi Bele Bath, Neer Dosa, Ragi Mudde, Mysore Pak, and filter coffee.
+            </p>
+          </a>
+          <a href="/wildlife-parks" class="block rounded-2xl border border-slate-700 bg-slate-900/70 p-4 text-sm hover:border-emerald-400/60 transition">
+            <h3 class="text-sm font-semibold text-slate-50">Wildlife & Treks</h3>
+            <p class="mt-1 text-xs text-slate-300">
+              Safaris in Bandipur, Nagarhole, and Bhadra, or treks in Kudremukh and Kodachadri.
+            </p>
+          </a>
+          <a href="/destinations/udupi" class="block rounded-2xl border border-slate-700 bg-slate-900/70 p-4 text-sm hover:border-emerald-400/60 transition">
+            <h3 class="text-sm font-semibold text-slate-50">Spiritual Circuits</h3>
+            <p class="mt-1 text-xs text-slate-300">
+              Visit temples at Sringeri, Udupi, Murudeshwar, Dharmasthala, and many more.
+            </p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plan your trip section -->
+    <section
+      id="plan"
+      class="mx-auto max-w-6xl space-y-8 px-6 py-16 md:py-20"
+    >
+      <div class="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">
+            Plan Your Journey
+          </p>
+          <h2 class="mt-1 text-2xl font-semibold tracking-tight text-slate-50 md:text-3xl">
+            Getting to Karnataka & best time to visit
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-slate-300">
+          Whether you fly into Bengaluru, arrive by train, or drive across state borders, Karnataka is well connected
+          and welcoming throughout the year.
+        </p>
+      </div>
+
+      <div class="grid gap-6 md:grid-cols-[2fr,3fr]">
+        <div class="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 text-sm">
+          <h3 class="text-sm font-semibold text-slate-50">How to reach</h3>
+          <ul class="mt-2 space-y-2 text-xs text-slate-300">
+            <li><span class="font-semibold text-emerald-300">By Air:</span> International and domestic airports at Bengaluru, Mangaluru, Hubballi, Mysuru, and more.</li>
+            <li><span class="font-semibold text-emerald-300">By Rail:</span> Extensive railway network connecting major cities and tourist hubs.</li>
+            <li><span class="font-semibold text-emerald-300">By Road:</span> Well maintained highways and scenic routes through Western Ghats and countryside.</li>
+          </ul>
+        </div>
+
+        <div class="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/70 p-5 text-sm">
+          <h3 class="text-sm font-semibold text-slate-50">Best time & suggested trips</h3>
+          <ul class="mt-2 space-y-2 text-xs text-slate-300">
+            <li><span class="font-semibold text-emerald-300">Winter (Oct–Feb):</span> Ideal for heritage, city breaks, and hill stations.</li>
+            <li><span class="font-semibold text-emerald-300">Monsoon (Jun–Sep):</span> Lush green ghats, waterfalls in full glory, perfect for nature lovers.</li>
+            <li><span class="font-semibold text-emerald-300">Summer (Mar–May):</span> Pleasant in hill stations and coastal areas.</li>
+          </ul>
+          <p class="mt-3 text-xs text-slate-300">
+            Short on time? Try a 3-day Mysuru–Srirangapatna–Brindavan Gardens circuit, or a 4-day Coorg–Chikmagalur
+            coffee trail. With a week, combine Hampi, Badami, and Gokarna for heritage plus beaches.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Karnataka Tourism section (for About Us dropdown) -->
+    <section
+      id="about"
+      class="border-t border-slate-800 bg-slate-950/80"
+    >
+      <div class="mx-auto max-w-6xl space-y-6 px-6 py-16 md:py-20">
+        <div class="max-w-2xl space-y-3">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">
+            About Karnataka Tourism
+          </p>
+          <h2 class="text-2xl font-semibold tracking-tight text-slate-50 md:text-3xl">
+            Celebrating the many worlds within one state
+          </h2>
+          <p class="text-sm text-slate-300">
+            Karnataka Tourism showcases the state's rich blend of heritage, wildlife, spirituality, cuisine, and
+            modern city life. From UNESCO heritage sites and Western Ghats to vibrant coastal towns and tech hubs,
+            Karnataka invites travellers to experience India in multiple shades.
+          </p>
+        </div>
+        <div class="grid gap-4 md:grid-cols-3 text-xs text-slate-300">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
+            <h3 class="text-sm font-semibold text-slate-50">Vision</h3>
+            <p class="mt-1">
+              To make Karnataka one of India's most loved and responsible travel destinations, celebrating culture,
+              nature, and communities.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
+            <h3 class="text-sm font-semibold text-slate-50">What we promote</h3>
+            <p class="mt-1">
+              Heritage circuits, eco and coffee tourism, coastal experiences, wildlife safaris, spiritual journeys,
+              and urban breaks.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
+            <h3 class="text-sm font-semibold text-slate-50">Travellers we serve</h3>
+            <p class="mt-1">
+              Solo explorers, families, students, photographers, pilgrims, and international visitors.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Helpdesk section -->
+    <section
+      id="contact"
+      class="border-t border-slate-800 bg-slate-950"
+    >
+      <div class="mx-auto max-w-6xl px-6 py-12 md:py-16">
+        <div class="grid gap-8 md:grid-cols-[3fr,2fr] items-start">
+          <div class="space-y-3">
+            <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">
+              Contact & Helpdesk
+            </p>
+            <h2 class="text-2xl font-semibold tracking-tight text-slate-50 md:text-3xl">
+              Plan with confidence
+            </h2>
+            <p class="text-sm text-slate-300">
+              For detailed itineraries, bookings, or official information, reach out to the Karnataka Tourism
+              helpdesk or visit your nearest certified information centre.
+            </p>
+          </div>
+          <div class="space-y-3 rounded-2xl border border-slate-800 bg-slate-900/80 p-5 text-sm text-slate-200">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">Tourism Helpdesk</p>
+              <p class="mt-1 text-xs text-slate-300">(Replace with official details when available)</p>
+            </div>
+            <div class="space-y-1 text-xs text-slate-300">
+              <p>Email: tourism@example.karnataka.in</p>
+              <p>Phone: +91-80-0000 0000</p>
+              <p>Timings: 10:00 AM - 6:00 PM IST, Monday to Saturday</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    if (typeof window !== 'undefined') {
+      const hideLoader = () => {
+        const el = document.getElementById('page-loader');
+        if (!el) return;
+        el.classList.add('opacity-0', 'pointer-events-none');
+        window.setTimeout(() => {
+          if (el.parentElement) {
+            el.parentElement.removeChild(el);
+          }
+        }, 600);
+      };
+
+      window.addEventListener('load', hideLoader);
+      window.setTimeout(hideLoader, 2000);
+    }
+  </script>
 </Layout>

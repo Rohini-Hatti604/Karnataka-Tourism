@@ -1,0 +1,158 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Travel Stories | Karnataka Tourism">
+  <main class="bg-slate-950 text-slate-50">
+    <section class="mx-auto max-w-6xl px-6 pt-16 pb-10 md:pt-20 md:pb-14">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">Experiences</p>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-50 md:text-4xl">
+        Travel Stories from Karnataka
+      </h1>
+      <p class="mt-3 max-w-3xl text-sm text-slate-300 md:text-base">
+        Imagine yourself walking under palace lights, trekking misty hills, watching waves crash at cliffside temples,
+        and listening to folk drums at night. These curated story-style journeys give you ideas for how to experience
+        Karnataka like a traveller, not just a tourist.
+      </p>
+    </section>
+
+    <section class="mx-auto max-w-6xl px-6 pb-16 md:pb-20">
+      <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <!-- Story: Palace Lights & Festival Nights -->
+        <a
+          href="/fairs-festivals/mysuru-dasara"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/fairs-festivals/mysuru-dasara.jpg"
+              alt="Mysuru Dasara procession and illuminated Mysore Palace"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">City Story</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Palace Lights & Festival Nights</h2>
+            <p class="text-sm text-slate-300">
+              Follow a two-day story in Mysuru, from quiet mornings at markets to grand evenings when the palace and
+              Dasara processions light up the city.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Mysuru • Dasara • Heritage Walks</p>
+          </div>
+        </a>
+
+        <!-- Story: Ruins by the River -->
+        <a
+          href="/destinations/hampi"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/Hampi/Vijaya_Vittala_Temple.jpg"
+              alt="Vijaya Vittala Temple complex at Hampi"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">UNESCO Story</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Ruins by the River</h2>
+            <p class="text-sm text-slate-300">
+              Drift through sunrise coracle rides, stone chariots, and sunset viewpoints as you imagine a slow three-day
+              wander through Hampi.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Hampi • Boulders • Tungabhadra</p>
+          </div>
+        </a>
+
+        <!-- Story: Coffee Mornings, Misty Evenings -->
+        <a
+          href="/destinations/coorg"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/hill-stations/chikmagalur-kemmanagundi.jpg"
+              alt="Misty hills and coffee landscapes in Karnataka"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">Hill Story</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Coffee Mornings, Misty Evenings</h2>
+            <p class="text-sm text-slate-300">
+              Picture homestays, plantation walks, and firelit dinners in Coorg and Chikmagalur over a relaxed long
+              weekend.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Coorg • Chikmagalur • Coffee Trails</p>
+          </div>
+        </a>
+
+        <!-- Story: Cliffs, Coves & Temple Bells -->
+        <a
+          href="/beaches-coast"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/beaches-cost/karwar-coastal-drives.jpg"
+              alt="Cliffs, coves and beaches around Gokarna and Karwar"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">Coastal Story</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Cliffs, Coves & Temple Bells</h2>
+            <p class="text-sm text-slate-300">
+              Follow a coastline story from quiet coves to temple towers, with sunsets, beach walks, and seafood stops.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Gokarna • Karwar • Arabian Sea</p>
+          </div>
+        </a>
+
+        <!-- Story: Waterfalls & Cloud-Kissed Roads -->
+        <a
+          href="/destinations/jog-falls"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/jog-falls/viewpoints-trails.jpg"
+              alt="Jog Falls and winding Western Ghats roads"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">Ghat Story</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Waterfalls & Cloud-Kissed Roads</h2>
+            <p class="text-sm text-slate-300">
+              Drive through bends, pause at viewpoints, and listen to the roar of Jog Falls in this monsoon-ready story.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Jog Falls • Sharavathi Valley • Ghats</p>
+          </div>
+        </a>
+
+        <!-- Story: Evenings in the Garden City -->
+        <a
+          href="/destinations/bengaluru/food-nightlife"
+          class="group flex h-full flex-col overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/70 shadow-lg shadow-slate-950/40 transition hover:-translate-y-1 hover:border-emerald-400/60"
+        >
+          <div class="h-44 overflow-hidden md:h-48">
+            <img
+              src="/images/bengaluru/food-nightlife.jpg"
+              alt="Food and nightlife scenes in Bengaluru"
+              class="h-full w-full object-cover"
+            />
+          </div>
+          <div class="flex flex-1 flex-col space-y-2 p-5">
+            <p class="text-[11px] font-semibold uppercase tracking-[0.2em] text-emerald-300">City Story</p>
+            <h2 class="text-lg font-semibold text-slate-50 group-hover:text-emerald-200">Evenings in the Garden City</h2>
+            <p class="text-sm text-slate-300">
+              String together cafes, breweries, gardens, and live-music corners for a weekend of stories in Bengaluru.
+            </p>
+            <p class="mt-auto text-xs font-medium text-emerald-300">Bengaluru • Cafes • Nightlife</p>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+</Layout>

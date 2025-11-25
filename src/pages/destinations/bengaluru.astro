@@ -1,0 +1,103 @@
+---
+import Layout from '../../layouts/Layout.astro';
+---
+
+<Layout title="Bengaluru | Karnataka Tourism">
+  <main class="bg-slate-950 text-slate-50">
+    <section class="relative mx-auto max-w-6xl px-6 pt-16 pb-10 md:pt-20 md:pb-14">
+      <p class="text-xs font-semibold uppercase tracking-[0.2em] text-emerald-300">
+        Capital City of Karnataka
+      </p>
+      <h1 class="mt-2 text-3xl font-bold tracking-tight text-slate-50 md:text-4xl">
+        Bengaluru
+      </h1>
+      <p class="mt-3 max-w-3xl text-sm text-slate-300 md:text-base">
+        Bengaluru (Bangalore) is India's dynamic tech hub, known for its pleasant climate, tree-lined avenues,
+        vibrant food and brewery scene, and a blend of historic gardens and modern skylines.
+      </p>
+    </section>
+
+    <section class="mx-auto max-w-6xl grid gap-6 px-6 pb-16 md:grid-cols-[2fr,1fr] md:pb-20">
+      <div class="space-y-5">
+        <a
+          href="/destinations/bengaluru/lalbagh-cubbon-park"
+          class="block rounded-2xl border border-slate-800 bg-slate-900/70 p-5 hover:border-emerald-500/80 hover:bg-slate-900/90 transition"
+        >
+          <div class="mb-3 overflow-hidden rounded-xl border border-slate-800">
+            <img
+              src="/images/bengaluru/lalbagh-cubbon.jpg"
+              alt="View of Lalbagh Botanical Garden and Cubbon Park in Bengaluru"
+              class="w-full h-72 object-cover md:h-80"
+            />
+          </div>
+          <h2 class="text-lg font-semibold text-slate-50">Lalbagh & Cubbon Park</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            Explore historic green lungs of the city - Lalbagh Botanical Garden with its glasshouse and rare plants,
+            and Cubbon Park with shaded paths, statues, and nearby museums.
+          </p>
+        </a>
+
+        <a
+          href="/destinations/bengaluru/vidhana-soudha"
+          class="block rounded-2xl border border-slate-800 bg-slate-900/70 p-5 hover:border-emerald-500/80 hover:bg-slate-900/90 transition"
+        >
+          <div class="mb-3 overflow-hidden rounded-xl border border-slate-800">
+            <img
+              src="/images/bengaluru/Vidhana-Soudha.jpg"
+              alt="Vidhana Soudha building in Bengaluru"
+              class="w-full h-72 object-cover md:h-80"
+            />
+          </div>
+          <h2 class="text-lg font-semibold text-slate-50">Vidhana Soudha</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            Vidhana Soudha houses Karnataka's state legislature and is one of Bengaluru's most photographed landmarks,
+            especially when illuminated in the evening.
+          </p>
+        </a>
+
+        <a
+          href="/destinations/bengaluru/food-nightlife"
+          class="block rounded-2xl border border-slate-800 bg-slate-900/70 p-5 hover:border-emerald-500/80 hover:bg-slate-900/90 transition"
+        >
+          <div class="mb-3 overflow-hidden rounded-xl border border-slate-800">
+            <img
+              src="/images/bengaluru/food-nightlife.jpg"
+              alt="Food, cafes and nightlife in Bengaluru"
+              class="w-full h-72 object-cover md:h-80"
+            />
+          </div>
+          <h2 class="text-lg font-semibold text-slate-50">Food, Cafes & Nightlife</h2>
+          <p class="mt-2 text-sm text-slate-300">
+            From iconic darshinis and filter coffee joints to global restaurants, microbreweries, and live-music
+            venues, Bengaluru is a paradise for food and culture lovers.
+          </p>
+        </a>
+      </div>
+
+      <aside class="space-y-4 rounded-2xl border border-slate-800 bg-slate-900/80 p-5 text-sm text-slate-200">
+        <div>
+          <h2 class="text-sm font-semibold text-slate-50">Trip Essentials</h2>
+          <ul class="mt-2 space-y-1 text-xs text-slate-300">
+            <li><span class="font-semibold text-emerald-300">Nearest Airport:</span> Kempegowda International Airport</li>
+            <li><span class="font-semibold text-emerald-300">Nearest Railway Stations:</span> KSR Bengaluru, Yesvantpur</li>
+            <li><span class="font-semibold text-emerald-300">Best Time:</span> Year round, especially Oct - Feb</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-sm font-semibold text-slate-50">Ideal Duration</h2>
+          <p class="mt-1 text-xs text-slate-300">2 - 3 days for city attractions, longer if you plan day trips around.</p>
+        </div>
+      </aside>
+    </section>
+
+    <script>
+      if (typeof window !== 'undefined') {
+        document.querySelectorAll('[data-expand-card]').forEach((card) => {
+          card.addEventListener('click', () => {
+            card.classList.toggle('expanded');
+          });
+        });
+      }
+    </script>
+  </main>
+</Layout>
